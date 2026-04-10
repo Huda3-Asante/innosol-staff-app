@@ -1,0 +1,16 @@
+body {
+  background-color: #f4f6f9;
+}
+
+h2 {
+  font-weight: 700;
+}
+
+.table td,
+.table th {
+  vertical-align: middle;
+}
+
+.btn {
+  margin-right: 4px;
+}
